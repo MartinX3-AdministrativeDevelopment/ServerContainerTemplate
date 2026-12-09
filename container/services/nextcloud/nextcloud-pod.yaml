@@ -7,7 +7,7 @@ spec:
   restartPolicy: OnFailure
   containers:
     - name: app
-      image: lscr.io/linuxserver/nextcloud:35.0.3@sha256:b2486f8c9c21f1bd885b10d0689e07ec675a21051bdcf7548025f6c4c5d447eb
+      image: lscr.io/linuxserver/nextcloud:35.0.3@sha256:5e83cf78702cb01d3fc633f68000e480959700b03d7702e0129fa3ab36fb0886
       imagePullPolicy: Always
       env:
         - name: APACHE_DISABLE_REWRITE_IP
