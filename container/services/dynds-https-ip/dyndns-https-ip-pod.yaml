@@ -33,7 +33,7 @@ spec:
         seccompProfile:
           type: RuntimeDefault
     - name: https
-      image: ghcr.io/linuxserver/swag:5.12.1@sha256:e777411b50e12917ccef20882c2fd5ba019b139ed064602171827ccff49d6cb2
+      image: ghcr.io/linuxserver/swag:5.12.1@sha256:ec9c81261334e9294d8ef1e9cef4bbde3a617955942482a9d4c0139b79b463ab
       imagePullPolicy: Always
       env:
         - name: DUCKDNSTOKEN
