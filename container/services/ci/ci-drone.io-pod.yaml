@@ -50,7 +50,7 @@ spec:
         - name: docker.sock-hostpath
           mountPath: /var/run/docker.sock
     - name: drone.io-server
-      image: docker.io/drone/drone:2.28@sha256:db618a08f06ca3564ba2c1ac420000085b97b2a5b54795ff7eb830b3fd63b09e
+      image: docker.io/drone/drone:2.28@sha256:64c370614f949ee485e6ba8bd75724222b5a7049701221831a153f8c49caa201
       imagePullPolicy: Always
       env:
         - name: DRONE_GITHUB_CLIENT_ID
